@@ -1,0 +1,1 @@
+This project involves cleaning and analyzing a sales dataset using Python. Data preprocessing techniques were applied to check for missing values and duplicate records. Visualizations were created to understand sales patterns and identify key business insights. The project demonstrates fundamental data cleaning and data visualization skills using Pandas and Matplotlib.
